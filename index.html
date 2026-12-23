@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz Natal</title>
+<meta name="description" content="Uma surpresa feita especialmente para você.">
+<meta property="og:title" content="Uma surpresa para você">
+<meta property="og:description" content="Abra com carinho.">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070c10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4l7.6 17.6L58 23l-14 12.4L48.4 54 32 44.2 15.6 54 20 35.4 6 23l18.4-1.4z' fill='%23d6b25e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- gradientes compartilhados -->
+<svg class="defs" aria-hidden="true">
+  <defs>
+    <radialGradient id="sealG" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#fdeec0"/><stop offset=".5" stop-color="#d4a64c"/><stop offset="1" stop-color="#6f4e18"/>
+    </radialGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0c2"/><stop offset=".5" stop-color="#d6b25e"/><stop offset="1" stop-color="#8a6624"/>
+    </linearGradient>
+    <linearGradient id="goldBow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1c6"/><stop offset=".45" stop-color="#e2bb5e"/><stop offset="1" stop-color="#94701f"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="moon" aria-hidden="true"></div>
+<svg id="lights" class="lights" aria-hidden="true"></svg>
+<div class="vignette" aria-hidden="true"></div>
+<div class="dimmer" aria-hidden="true"></div>
+
+<button id="musicBtn" class="music-btn" aria-label="Ligar ou desligar a música" hidden>
+  <svg class="ic-on" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.6 6a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  <svg class="ic-off" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+</button>
+
+<!-- ETAPA 1 -->
+<section id="s1" class="scene active">
+  <svg class="scenery" id="scenery" viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="s1-content">
+    <div class="rv" style="--d:.5s"><h1 class="title script">Feliz Natal,<br>meu amor!</h1></div>
+    <div class="rv" style="--d:1.6s"><p class="subtitle">Preparei uma pequena surpresa para você...</p></div>
+    <div class="rv" style="--d:2.4s">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="env-letter">
+          <svg viewBox="0 0 120 60" aria-hidden="true">
+            <path d="M10 30h34M76 30h34" stroke="#b08a3a" stroke-width=".8"/>
+            <path d="M60 44C48 36 45 26 52 22c4-2 7 0 8 3 1-3 4-5 8-3 7 4 4 14-8 22z" fill="#b8892f" opacity=".9"/>
+          </svg>
+        </div>
+        <svg class="env-pocket" viewBox="0 0 100 64" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="pk1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5f0d1d"/><stop offset="1" stop-color="#741427"/></linearGradient>
+            <linearGradient id="pk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a1a30"/><stop offset="1" stop-color="#6a1023"/></linearGradient>
+          </defs>
+          <polygon points="0,0 53,36 0,64" fill="url(#pk1)"/>
+          <polygon points="100,0 47,36 100,64" fill="#5c0c1c"/>
+          <polygon points="0,64 50,29 100,64" fill="url(#pk2)"/>
+          <path d="M0,64 L50,29 L100,64" fill="none" stroke="#d6b25e" stroke-width=".35" opacity=".7"/>
+        </svg>
+        <div class="env-flap">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d1529"/><stop offset="1" stop-color="#9a1f36"/></linearGradient></defs>
+            <polygon points="0,0 100,0 50,100" fill="url(#fl)"/>
+            <path d="M0,0 L50,100 L100,0" fill="none" stroke="#d6b25e" stroke-width=".6" opacity=".8"/>
+          </svg>
+        </div>
+        <div class="seal">
+          <div class="seal-half l"><svg viewBox="0 0 60 60"><use href="#sealArt"/></svg></div>
+          <div class="seal-half r"><svg viewBox="0 0 60 60"><use href="#sealArt"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" style="--d:3.2s"><button class="btn-gold" id="openBtn">Abrir minha surpresa</button></div>
+  </div>
+</section>
+
+<svg class="defs" aria-hidden="true">
+  <symbol id="sealArt" viewBox="0 0 60 60">
+    <path d="M30 2c4 0 5 3 8 3s6-1 8 1 1 5 3 7 5 3 5 6-2 5-2 8 3 5 2 8-4 3-5 6 0 6-3 8-5 0-8 2-4 4-8 4-5-3-8-3-6 2-8 0-1-5-3-7-5-2-6-5 2-5 2-8-3-5-2-8 4-4 5-7 0-5 3-7 5 0 8-2 4-5 8-5z" fill="url(#sealG)"/>
+    <circle cx="30" cy="30" r="19" fill="none" stroke="#7a5719" stroke-width="1" opacity=".55"/>
+    <circle cx="30" cy="30" r="16.5" fill="none" stroke="#fff0c2" stroke-width=".5" opacity=".5"/>
+    <path d="M30 40C19 33 17 25 23 21.5c3.5-2 6.2-.2 7 2.3.8-2.5 3.5-4.3 7-2.3 6 3.5 4 11.5-7 18.5z" fill="#a97a2c" stroke="#6f4e18" stroke-width=".8"/>
+    <path d="M24 23.5c1.5-1 3.5-.5 4.2 1" stroke="#fff3cf" stroke-width=".9" fill="none" opacity=".7"/>
+  </symbol>
+</svg>
+
+<!-- ETAPA 2 -->
+<section id="s2" class="scene">
+  <header class="s2-head" id="s2head">
+    <div class="rv" style="--d:.2s"><p class="lead">Se eu pudesse guardar nossos melhores momentos em uma árvore de Natal, ela seria assim.</p></div>
+    <div class="rv" style="--d:1.2s"><p class="hint">Toque em cada enfeite para descobrir uma lembrança.</p></div>
+    <p class="final-msg script">Ainda falta uma última surpresa...</p>
+  </header>
+  <div class="tree-wrap rv" style="--d:.6s"><svg id="tree" class="tree" viewBox="0 0 300 420"></svg></div>
+  <div class="rv" style="--d:1.8s"><div class="progress" id="progress"><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+
+<!-- ETAPA 3 -->
+<section id="s3" class="scene">
+  <div class="letter">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div class="letter-scroll" id="letterScroll">
+      <div class="letter-orn" aria-hidden="true">
+        <svg viewBox="0 0 200 30">
+          <path d="M20 15h62M118 15h62" stroke="#b08a3a" stroke-width=".8"/>
+          <circle cx="16" cy="15" r="1.6" fill="#b08a3a"/><circle cx="184" cy="15" r="1.6" fill="#b08a3a"/>
+          <path d="M100 3l2.6 8.4 8.4 3.6-8.4 3.6L100 27l-2.6-8.4-8.4-3.6 8.4-3.6z" fill="#b8892f"/>
+          <path d="M88 15q-6-6-12 0M112 15q6-6 12 0" stroke="#b08a3a" stroke-width=".8" fill="none"/>
+        </svg>
+      </div>
+      <div class="letter-text" id="letterText"><span class="pen" id="pen"></span></div>
+      <div class="letter-end" id="letterEnd"><button class="btn-gold" id="moreBtn">Tem mais uma coisinha...</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ETAPAS 4 e 5 -->
+<section id="s4" class="scene">
+  <div class="rv tease-wrap" style="--d:.8s"><p class="tease script" id="tease">Você achou que tinha acabado?</p></div>
+  <div class="stage" id="stage">
+    <div class="cone"></div>
+    <div class="spot"></div>
+    <div class="gift-shadow" id="giftShadow"></div>
+    <div class="beam" id="beam"></div>
+
+    <div class="card-wrap" id="cardWrap">
+      <div class="card-rays"></div>
+      <div class="card-halo"></div>
+      <div class="card" id="card">
+        <div class="card-face card-front">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="30" fill="none" stroke="url(#goldV)" stroke-width="1.4"/>
+            <circle cx="50" cy="50" r="26" fill="none" stroke="#d6b25e" stroke-width=".5" opacity=".7"/>
+            <path d="M50 37a7 7 0 0 0-4 12.8L44 64h12l-2-14.2A7 7 0 0 0 50 37z" fill="url(#goldV)"/>
+            <g fill="#f3dc9a">
+              <path d="M50 10l1.4 4.2 4.2 1.4-4.2 1.4L50 21.2l-1.4-4.2-4.2-1.4 4.2-1.4z"/>
+              <path d="M50 78.8l1.4 4.2 4.2 1.4-4.2 1.4L50 90l-1.4-4.2-4.2-1.4 4.2-1.4z"/>
+              <circle cx="16" cy="50" r="1.4"/><circle cx="84" cy="50" r="1.4"/>
+            </g>
+          </svg>
+          <i class="card-shine"></i>
+        </div>
+        <div class="card-face card-back"><p class="clue" id="clue"></p></div>
+      </div>
+    </div>
+
+    <div class="gift" id="gift">
+      <div class="gift-in"><div class="gift-wob"><div class="gift-rot">
+        <div class="body">
+          <div class="face bf"><i class="rib-v"></i></div>
+          <div class="face bb"><i class="rib-v"></i></div>
+          <div class="face br"><i class="rib-v"></i></div>
+          <div class="face bl"><i class="rib-v"></i></div>
+          <div class="face bd"></div>
+          <div class="face bglow"></div>
+        </div>
+        <div class="lid">
+          <div class="face lf"><i class="rib-v"></i></div>
+          <div class="face lb"><i class="rib-v"></i></div>
+          <div class="face lr"><i class="rib-v"></i></div>
+          <div class="face ll"><i class="rib-v"></i></div>
+          <div class="face lt"><i class="rib-v"></i><i class="rib-h"></i></div>
+          <div class="bow">
+            <svg viewBox="0 0 200 110" aria-hidden="true">
+              <g class="loopL">
+                <path d="M100 92C70 30 18 18 14 56c-3 30 38 42 86 36z" fill="url(#goldBow)" stroke="#8a6a24" stroke-width="1.5"/>
+                <path d="M96 86C72 50 40 40 30 58" fill="none" stroke="#fff3cf" stroke-width="2.2" opacity=".55"/>
+              </g>
+              <g class="loopR">
+                <path d="M100 92c30-62 82-74 86-36 3 30-38 42-86 36z" fill="url(#goldBow)" stroke="#8a6a24" stroke-width="1.5"/>
+                <path d="M104 86c24-36 56-46 66-28" fill="none" stroke="#fff3cf" stroke-width="2.2" opacity=".55"/>
+              </g>
+              <g class="knot"><ellipse cx="100" cy="92" rx="14" ry="12" fill="url(#goldBow)" stroke="#8a6a24" stroke-width="1.5"/><ellipse cx="96" cy="88" rx="5" ry="3" fill="#fff6da" opacity=".6"/></g>
+            </svg>
+          </div>
+        </div>
+      </div></div></div>
+    </div>
+    <div class="gift-hit" id="giftHit" role="button" aria-label="Abrir o presente"></div>
+  </div>
+  <p class="suspense" id="phrase"></p>
+  <button class="btn-solid" id="revealBtn">Revelar minha pista</button>
+</section>
+
+<!-- Polaroid -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="polaroid" id="polaroid">
+    <button class="close" id="closeBtn" aria-label="Fechar">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <img id="polImg" alt="">
+    <p class="caption" id="polCap"></p>
+  </div>
+</div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<audio id="music" src="audio/musica.mp3" preload="auto" loop playsinline></audio>
+<script src="js/main.js"></script>
+</body>
+</html>
